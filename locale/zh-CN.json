@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Clean Paste AI — 隐形字符与 Markdown 净化工具",
+    "description": "接入 Clean Paste AI 免费远程 MCP，精准扫描清理 450+ 隐形 Unicode、破折号与智能引号、AST 级清洗 Markdown 及富文本 HTML。",
+    "detail": "docs/DETAIL.md"
+  }
+}

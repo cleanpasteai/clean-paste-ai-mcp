@@ -1,0 +1,47 @@
+{
+  "name": "dsh-plugin-clean-paste-ai",
+  "version": "1.0.0",
+  "description": "Connect Clean Paste AI Remote MCP to DeepSeek Harness to scan/remove 450+ invisible Unicode characters, normalize em-dashes, strip Markdown, and convert pasted HTML.",
+  "homepage": "https://cleanpasteai.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/cleanpasteai/clean-paste-ai-mcp.git"
+  },
+  "license": "MIT",
+  "type": "module",
+  "icon": "./icon.svg",
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "mcp",
+    "mcp-server",
+    "unicode-cleaner",
+    "invisible-characters",
+    "markdown-stripper",
+    "clean-paste-ai"
+  ],
+  "exports": {
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "assets/icon.png",
+    "skills",
+    "commands",
+    ".mcp.json",
+    "README.md",
+    "README_CN.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Clean Paste AI — Unicode & Markdown Cleaner",
+    "description": "Detect and strip 450+ invisible Unicode characters, normalize em-dashes, clean Markdown, and convert pasted HTML via free Remote MCP.",
+    "detail": "docs/DETAIL.md"
+  }
+}

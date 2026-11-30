@@ -1,0 +1,8 @@
+- insert:
+    - id: clean-paste-ai-mcp
+      name: '@deepseek-ai/dsh-mcp-client'
+      config:
+        serverName: cleanpaste
+        transport: streamable-http
+        url: https://cleanpasteai.com/mcp
+        failOnStartupError: false

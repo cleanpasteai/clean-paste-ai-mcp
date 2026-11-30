@@ -1,0 +1,29 @@
+{
+  "name": "clean-paste-ai-marketplace",
+  "description": "Official Clean Paste AI plugin marketplace for Claude Code, ZCode, Cursor, DeepSeek Harness, and MCP-compatible agents.",
+  "owner": {
+    "name": "Clean Paste AI",
+    "url": "https://cleanpasteai.com"
+  },
+  "plugins": [
+    {
+      "name": "clean-paste-ai",
+      "source": "./",
+      "description": "Detect and remove 450+ invisible Unicode characters, normalize em-dashes and smart quotes, strip Markdown while preserving code & LaTeX, and convert pasted rich HTML via free Clean Paste AI Remote MCP.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Clean Paste AI",
+        "url": "https://cleanpasteai.com"
+      },
+      "homepage": "https://cleanpasteai.com",
+      "category": "productivity",
+      "keywords": [
+        "clean-paste-ai",
+        "invisible-characters",
+        "unicode-cleaner",
+        "markdown-stripper",
+        "mcp"
+      ]
+    }
+  ]
+}
